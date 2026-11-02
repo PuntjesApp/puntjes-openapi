@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.4.1 (2026-11-02)
+
+No changes to report, but the specs are different
+
 ## v2.4.0 (2026-10-30)
 
 ### API Changes
