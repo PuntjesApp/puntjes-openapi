@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.5.0 (2026-11-06)
+
+### API Changes
+
+#### POST /customers/by-external-id/{externalId}/loyalty-cards
+-  endpoint added
+
+#### POST /customers/{customer}/loyalty-cards
+-  endpoint added
+
 ## v2.4.1 (2026-11-02)
 
 No changes to report, but the specs are different
