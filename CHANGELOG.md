@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.6.0 (2026-11-11)
+
+### API Changes
+
+#### POST /transactions
+-  the request property `identifier` became nullable
+-  the request property `identifier` became optional
+
+### Info
+-  a breaking change was detected but the major version did not increase, from `2.5.0` to `2.6.0`
+
 ## v2.5.0 (2026-11-06)
 
 ### API Changes
