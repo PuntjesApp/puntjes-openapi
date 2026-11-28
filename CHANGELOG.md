@@ -1,5 +1,21 @@
 # Changelog
 
+## v2.7.0 (2026-11-28)
+
+### API Changes
+
+#### POST /gift-cards/load
+-  endpoint added
+
+#### POST /gift-cards/load/undo
+-  endpoint added
+
+#### POST /gift-cards/lookup
+-  endpoint added
+
+#### POST /gift-cards/redeem
+-  endpoint added
+
 ## v2.6.0 (2026-11-11)
 
 ### API Changes
