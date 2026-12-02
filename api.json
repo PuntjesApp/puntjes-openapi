@@ -2,7 +2,7 @@
     "openapi": "3.1.2",
     "info": {
         "title": "Puntjes",
-        "version": "2.7.0",
+        "version": "2.8.0",
         "description": "Puntjes Loyalty API"
     },
     "servers": [
@@ -3641,7 +3641,87 @@
                         "status": 404
                     },
                     {
+                        "code": "GIFT_CARD_REDEEM_UNDONE",
+                        "status": 422
+                    },
+                    {
                         "code": "IDEMPOTENCY_KEY_CONFLICT",
+                        "status": 422
+                    }
+                ]
+            }
+        },
+        "/gift-cards/redeem/undo": {
+            "post": {
+                "operationId": "undoGiftCardRedeem",
+                "tags": [
+                    "Gift cards"
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UndoGiftCardRedeemApiData"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "data": {
+                                            "$ref": "#/components/schemas/GiftCardApiData"
+                                        }
+                                    },
+                                    "required": [
+                                        "data"
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "$ref": "#/components/responses/Error400"
+                    },
+                    "401": {
+                        "$ref": "#/components/responses/Error401"
+                    },
+                    "403": {
+                        "$ref": "#/components/responses/Error403"
+                    },
+                    "404": {
+                        "$ref": "#/components/responses/Error404"
+                    },
+                    "415": {
+                        "$ref": "#/components/responses/Error415"
+                    },
+                    "422": {
+                        "$ref": "#/components/responses/Error422"
+                    },
+                    "429": {
+                        "$ref": "#/components/responses/Error429"
+                    },
+                    "500": {
+                        "$ref": "#/components/responses/Error500"
+                    }
+                },
+                "x-error-codes": [
+                    {
+                        "code": "FEATURE_NOT_ENABLED",
+                        "status": 403
+                    },
+                    {
+                        "code": "GIFT_CARD_NOT_FOUND",
+                        "status": 404
+                    },
+                    {
+                        "code": "GIFT_CARD_REDEEM_UNDO_NOT_ALLOWED",
                         "status": 422
                     }
                 ]
@@ -7953,6 +8033,22 @@
                     "idempotency_key"
                 ],
                 "title": "UndoGiftCardLoadApiData"
+            },
+            "UndoGiftCardRedeemApiData": {
+                "type": "object",
+                "properties": {
+                    "code": {
+                        "type": "string"
+                    },
+                    "idempotency_key": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "code",
+                    "idempotency_key"
+                ],
+                "title": "UndoGiftCardRedeemApiData"
             }
         },
         "responses": {

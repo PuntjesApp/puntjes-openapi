@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.8.0 (2026-12-02)
+
+### API Changes
+
+#### POST /gift-cards/redeem/undo
+-  endpoint added
+
 ## v2.7.0 (2026-11-28)
 
 ### API Changes
