@@ -2,7 +2,7 @@
     "openapi": "3.1.2",
     "info": {
         "title": "Puntjes",
-        "version": "2.8.0",
+        "version": "2.9.0",
         "description": "Puntjes Loyalty API"
     },
     "servers": [
@@ -6299,6 +6299,27 @@
                         "enum": [
                             "nth_purchase"
                         ]
+                    },
+                    "max_open_vouchers": {
+                        "type": [
+                            "integer",
+                            "null"
+                        ],
+                        "description": "The most valid vouchers of this card a customer can hold before the next stamp. Null means no limit."
+                    },
+                    "products": {
+                        "type": "array",
+                        "description": "The products that give a stamp, one per unit. Empty with no categories means every purchase gives one.",
+                        "items": {
+                            "$ref": "#/components/schemas/CampaignProductRuleData"
+                        }
+                    },
+                    "categories": {
+                        "type": "array",
+                        "description": "The product categories that give a stamp, one per unit of a product in them.",
+                        "items": {
+                            "type": "string"
+                        }
                     }
                 },
                 "required": [

@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.9.0 (2026-12-13)
+
+### API Changes
+
+#### GET /campaigns
+-  added the optional property `data/data/items/config/oneOf[subschema #3: NthPurchaseCampaignConfigData]/categories` to the response with the `200` status
+-  added the optional property `data/data/items/config/oneOf[subschema #3: NthPurchaseCampaignConfigData]/max_open_vouchers` to the response with the `200` status
+-  added the optional property `data/data/items/config/oneOf[subschema #3: NthPurchaseCampaignConfigData]/products` to the response with the `200` status
+
 ## v2.8.0 (2026-12-02)
 
 ### API Changes
